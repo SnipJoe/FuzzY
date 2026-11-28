@@ -6,10 +6,11 @@ Afrog/3.5.1 | Security Toolkit | Lightweight, Fast, and Direct to the Flaw.
 [✓] Cur:   0/pocs https://t.zsxq.com/lV66x 
 [✓] OOB:   Not required (no OOB PoCs) 
 ════════════════════════════════════════════════════════
-001 11-28 01:34:52 ssh-detect INFO www.szafi.com.cn:22 [ssh="SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.8"]
-002 11-28 01:34:52 ssh-detect INFO en.szafi.com.cn:22 [ssh="SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.8"]
-003 11-28 01:35:22 ssh-detect INFO www.sutpc.com:22 [ssh="SSH-2.0-OpenSSH_7.4"]
-004 11-28 01:35:42 telnet-detect INFO www.szafi.com.cn:22 
-005 11-28 01:35:42 telnet-detect INFO en.szafi.com.cn:22 
-006 11-28 01:36:28 telnet-detect INFO www.sutpc.com:22 
-007 11-28 01:36:41 telnet-detect INFO https://www.szsiq.com:23 
+001 11-29 03:51:43 smtp-detect INFO mailx.szap.com:25 
+002 11-29 03:52:56 smtp-detect INFO mx.szap.com:25 
+003 11-29 03:53:08 ssh-detect INFO www.szap.com:22 [ssh="SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.8"]
+004 11-29 03:54:46 telnet-detect INFO https://www.szsiq.com:23 
+005 11-29 03:54:51 telnet-detect INFO www.szap.com:22 
+006 11-29 03:55:48 telnet-detect INFO https://video.szzgh.org:23 
+007 11-29 03:56:30 telnet-detect INFO https://www.szzgh.org:23 
+008 11-29 03:56:30 telnet-detect INFO https://app.szzgh.org:23 
