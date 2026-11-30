@@ -1,17 +1,0 @@
-
-Afrog/3.5.1 | Security Toolkit | Lightweight, Fast, and Direct to the Flaw.
-════════════════════════════════════════════════════════
-[✓] Core:  3.5.1↑ (up to date) 
-[✓] POC:   0.5.29             
-[✓] Cur:   0/pocs https://t.zsxq.com/lV66x 
-[✓] OOB:   Not required (no OOB PoCs) 
-════════════════════════════════════════════════════════
-001 11-30 03:20:38 smtp-detect INFO mx.szap.com:25 
-002 11-30 03:21:21 smtp-detect INFO mailx.szap.com:25 
-003 11-30 03:21:34 ssh-detect INFO www.szap.com:22 [ssh="SSH-2.0-OpenSSH_10.2p1 Ubuntu-2ubuntu3.8"]
-004 11-30 03:23:00 telnet-detect INFO www.szap.com:22 
-005 11-30 03:23:14 telnet-detect INFO https://app.szzgh.org:23 
-006 11-30 03:23:14 telnet-detect INFO https://www.szzgh.org:23 
-007 11-30 03:24:34 telnet-detect INFO https://www.szsiq.com:23 
-008 11-30 03:24:46 telnet-detect INFO https://video.szzgh.org:23 
-009 11-30 03:57:42 shiro-detect INFO https://www.smartcitysz.com:443/ 
